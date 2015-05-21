@@ -1,23 +1,42 @@
 * Boot into wcml
 
-Change setting of BIOS or invoke boot medium selection dialog to let your system boot WCML.
-( insert screenshot )
+Change setting of BIOS or invoke boot medium selection dialog to let your system boot WCML from inserted USB drive.
+![Boot WCML](https://github.com/ntekpelek/wcml/blob/master/media/boot-usb.png)
+
 2. Connect to AP
 
-( insert screenshot )
+![Connet to WiFi network](https://github.com/ntekpelek/wcml/blob/master/media/connect.png)
 
-Use _network-manager_ to connect to Access Point.
+Use _network-manager_ to connect to your AP when system is booted to LXDE environment ( wcml-test is just an example ). If network is password protected you will be asked for password.
 
 3. Start wcml.
 
-( insert screenshot )
-Shortcut to _chromium_ browser pointing to wcml webapp is on your desktop.
+Shortcut to _chromium_ browser called WCML App is on your desktop. 
 
 4. Start survey.
 
-( screenshot - higlighted start survey )
-( screenshot - describe UI od do_survey )
-Click [change name] to 
+Once _chromium_ is started Wifi Coverage Mapper Live app will show. 
 
-5. 
+![Main page ](https://github.com/ntekpelek/wcml/blob/master/media/main-ui.png)
+
+By default, survey is called **example** (1), you can change it by clicking on \[change name\] (2) link.
+Presented floorplan (3) is just an example, you can provide your own in JPEG/PNG format by clicking \[set floorplan\] (5). Clicking \[reset app\] (6) will clear settings and restore defaults, while \[help\] (7) will bring you to this page ( if you have Internet connectivity ). 
+
+Most important button is \[start survey\] (4) which will start coverage mapping.
+
+### Coverage measurements
+
+Most of interactions with app is done by keyboard. You can move \[back\] (1) if you want to return to main screen. (2) is your main working area, (3) allow monitoring of signal level. Below is all keyboard keys
+which can be used:
+
+* **_arrow keys_** or VIM **_hjkl_** - move your position on floorplan ( marked by viewfinder )
+* **_shift_** /  **_ctrl_** - speed up / slow down movements 
+* **_enter_** or **_i_** - save value of signal level on floorplan
+* **_z_** - change zoom level
+* **_v_** / * **_V_** - decrease / increase opacity
+* **_g_** - generate heatmap
+
+
+
+  ![Surveying](https://github.com/ntekpelek/wcml/blob/master/media/do-survey-1.png)
 
