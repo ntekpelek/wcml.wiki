@@ -41,4 +41,4 @@ which can be used:
 
 ![Done](https://github.com/ntekpelek/wcml/blob/master/media/do-survey-2.png)
 
-Once you have gathered enough points you can generate heatmap, after that click **Generate deliverables** to compile Zip file containing your floorplan, heatmap and points in the form of HTML page.
+Once you have gathered enough points you can generate heatmap, after that click **Generate deliverables** to compile Zip file containing your floorplan, heatmap and points in the form of HTML page. Link to download will became available once you click.
