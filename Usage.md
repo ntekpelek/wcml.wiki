@@ -1,4 +1,4 @@
-1. Boot into wcml
+* Boot into wcml
 
 Change setting of BIOS or invoke boot medium selection dialog to let your system boot WCML.
 ( insert screenshot )
