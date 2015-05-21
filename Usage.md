@@ -26,6 +26,8 @@ Most important button is \[start survey\] (4) which will start coverage mapping.
 
 ### Coverage measurements
 
+![Surveying](https://github.com/ntekpelek/wcml/blob/master/media/do-survey-1.png)
+
 Most of interactions with app is done by keyboard. You can move \[back\] (1) if you want to return to main screen. (2) is your main working area, (3) allow monitoring of signal level. Below is all keyboard keys
 which can be used:
 
@@ -35,8 +37,8 @@ which can be used:
 * **_z_** - change zoom level
 * **_v_** / * **_V_** - decrease / increase opacity
 * **_g_** - generate heatmap
+* **_a_** - save AP position
 
+![Done](https://github.com/ntekpelek/wcml/blob/master/media/do-survey-2.png)
 
-
-  ![Surveying](https://github.com/ntekpelek/wcml/blob/master/media/do-survey-1.png)
-
+Once you have gathered enough points you can generate heatmap, after that click **Generate deliverables** to compile Zip file containing your floorplan, heatmap and points in the form of HTML page.
