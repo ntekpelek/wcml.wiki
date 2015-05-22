@@ -29,7 +29,7 @@ Most important button is \[start survey\] (4) which will start coverage mapping.
 
 ![Surveying](https://github.com/ntekpelek/wcml/blob/master/media/do-survey-1.png)
 
-Most of interactions with app is done by keyboard. You can move \[back\] (1) if you want to return to main screen. (2) is your main working area, (3) allow monitoring of signal level. Below is all keyboard keys
+Most of interactions with app is done by keyboard. You can move \[back\] (1) if you want to return to main screen. (2) is your main working area, (3) allow monitoring of signal level. Below is all keys
 which can be used:
 
 * **_arrow keys_** or VIM **_hjkl_** - move your position on floorplan ( marked by viewfinder )
