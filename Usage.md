@@ -39,6 +39,7 @@ which can be used:
 * **_v_** / **_V_** - decrease / increase opacity
 * **_g_** - generate heatmap
 * **_a_** - save AP position
+* **_r_** - reset survey, will delete heatmap remove all points and position of AP
 
 ![Done](https://github.com/ntekpelek/wcml/blob/master/media/do-survey-2.png)
 
