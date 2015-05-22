@@ -36,7 +36,7 @@ which can be used:
 * **_shift_** /  **_ctrl_** - speed up / slow down movements 
 * **_enter_** or **_i_** - save value of signal level on floorplan
 * **_z_** - change zoom level
-* **_v_** / * **_V_** - decrease / increase opacity
+* **_v_** / **_V_** - decrease / increase opacity
 * **_g_** - generate heatmap
 * **_a_** - save AP position
 
