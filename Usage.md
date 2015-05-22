@@ -1,19 +1,20 @@
-##  Boot into wcml
+###  Boot into wcml
 
 Change setting of BIOS or invoke boot medium selection dialog to let your system boot WCML from inserted USB drive.
+
 ![Boot WCML](https://github.com/ntekpelek/wcml/blob/master/media/boot-usb.png)
 
-##  Connect to AP
+###  Connect to AP
 
 ![Connet to WiFi network](https://github.com/ntekpelek/wcml/blob/master/media/connect.png)
 
 Use _network-manager_ to connect to your AP when system is booted to LXDE environment ( wcml-test is just an example ). If network is password protected you will be asked for password.
 
-##  Start wcml.
+###  Start wcml
 
 Shortcut to _chromium_ browser called WCML App is on your desktop. 
 
-##  Start survey.
+###  Start survey
 
 Once _chromium_ is started Wifi Coverage Mapper Live app will show. 
 
@@ -24,7 +25,7 @@ Presented floorplan (3) is just an example, you can provide your own in JPEG/PNG
 
 Most important button is \[start survey\] (4) which will start coverage mapping.
 
-## Coverage measurements
+### Coverage measurements
 
 ![Surveying](https://github.com/ntekpelek/wcml/blob/master/media/do-survey-1.png)
 
