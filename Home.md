@@ -6,7 +6,7 @@ WCML is live-usb distro prepared with one goal in mind: provide tool which helps
 
 ### Preparation of WCML on USB drive
 
-1. Download compressed wcml pendrive image:
+1. Download compressed wcml pendrive image ( min. size of pendrive is 2GB ):
     
     [link]
 2. Compare SHA1 sum:
@@ -15,7 +15,7 @@ WCML is live-usb distro prepared with one goal in mind: provide tool which helps
 3. Extract image:
 
     `tar xvjf wcml-v1.0.tar.gz`
-4. Write image to pendrive:
+4. Write image to pendrive ( as root ):
 
     `dd if=wcml-v1.0.bin of=/dev/sdX`
     
