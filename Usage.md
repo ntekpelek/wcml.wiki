@@ -35,10 +35,10 @@ which can be used:
 * **_arrow keys_** or VIM **_hjkl_** - move your position on floorplan ( marked by viewfinder )
 * **_shift_** /  **_ctrl_** - speed up / slow down movements 
 * **_enter_** or **_i_** - save value of signal level on floorplan
-* **_z_** - change zoom level
-* **_v_** / **_V_** - decrease / increase opacity
-* **_g_** - generate heatmap
 * **_a_** - save AP position
+* **_z_** - change zoom level
+* **_g_** - generate heatmap
+* **_v_** / **_V_** - decrease / increase opacity of heatmap ( must be generated )
 * **_r_** - reset survey, will delete heatmap remove all points and position of AP
 
 ![Done](https://github.com/ntekpelek/wcml/blob/master/media/do-survey-2.png)
