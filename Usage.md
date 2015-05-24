@@ -1,6 +1,6 @@
 ###  Boot into wcml
 
-Plug in prepared USB drive. Change setting of BIOS or invoke boot medium selection dialog to let your system boot WCML from inserted USB drive.
+Plug in prepared USB drive. Change BIOS setting or invoke boot medium selection dialog to let your system boot WCML from inserted USB drive.
 
 ![Boot WCML](https://github.com/ntekpelek/wcml/blob/master/media/boot-usb.png)
 
