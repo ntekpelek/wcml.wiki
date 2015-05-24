@@ -14,12 +14,12 @@ WCML is live-usb distro prepared with one goal in mind: provide tool which helps
     `sha1sum wcml-v1.0.dd.tar.gz` must equal `cefd7459509cacf02121f8217c0f03c867278269`
 3. Extract image:
 
-    `tar xvjf wcml-v1.0.tar.gz`
+    `tar xvjf wcml-v1.0.dd.tar.gz`
 4. Write image to pendrive ( as root ):
 
     `dd if=wcml-v1.0.dd of=/dev/sdX`
     
-    Replace sdX in `of=/dev/sdX` with inserted USB drive. Be careful when you declare device where image will be written. Use _dmesg_ to check how is your USB drive recognized by system.
+    Replace sdX in `of=/dev/sdX` with inserted USB drive. Be careful when you declare device where image will be written. Use _dmesg_ to check how is your  pendrive recognized by system.
 
 5. Follow [Usage](https://github.com/ntekpelek/wcml/wiki/Usage) guide.
 
